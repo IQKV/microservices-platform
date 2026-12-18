@@ -470,8 +470,6 @@ services:
 
       # Multi-tenancy
       ROLLOUT_MODE: ${ROLLOUT_MODE:-MULTI_TENANT}
-      DEFAULT_TENANT_KEY: ${DEFAULT_TENANT_KEY:-}
-      DEFAULT_TENANT_NAME: ${DEFAULT_TENANT_NAME:-Default Organization}
 
       # Observability
       OTEL_SERVICE_NAME: foundation-iam-service
@@ -697,8 +695,6 @@ services:
 
       # Multi-tenancy
       ROLLOUT_MODE: ${ROLLOUT_MODE:-MULTI_TENANT}
-      DEFAULT_TENANT_KEY: ${DEFAULT_TENANT_KEY:-}
-      DEFAULT_TENANT_NAME: ${DEFAULT_TENANT_NAME:-Default Organization}
 
       # Billing service — quota / plan enforcement
       BILLING_SERVICE_URI: http://foundation-billing-service:8080
@@ -782,7 +778,6 @@ services:
 
       # Multi-tenancy
       ROLLOUT_MODE: ${ROLLOUT_MODE:-MULTI_TENANT}
-      DEFAULT_TENANT_KEY: ${DEFAULT_TENANT_KEY:-}
 
       # Observability
       OTEL_SERVICE_NAME: foundation-ai-chat-service
@@ -871,7 +866,6 @@ services:
 
       # Multi-tenancy
       ROLLOUT_MODE: ${ROLLOUT_MODE:-MULTI_TENANT}
-      DEFAULT_TENANT_KEY: ${DEFAULT_TENANT_KEY:-}
 
       # Observability
       OTEL_SERVICE_NAME: foundation-gateway-service

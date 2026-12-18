@@ -76,9 +76,6 @@ data:
   # Valid values: MULTI_TENANT | SINGLE_TENANT
   ROLLOUT_MODE: {{ .Values.platform.rolloutMode | default "MULTI_TENANT" | quote }}
 
-  # Default tenant name — display name for the default tenant in SINGLE_TENANT mode
-  # Maps to iqkv.tenancy.default-tenant-name in application.yml
-  DEFAULT_TENANT_NAME: {{ .Values.platform.defaultTenantName | default "Acme Corp." | quote }}
 
   # Helm release info
   HELM_RELEASE_NAME: {{ .Release.Name | quote }}
