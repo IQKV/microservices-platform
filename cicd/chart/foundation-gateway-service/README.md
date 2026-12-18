@@ -208,4 +208,4 @@ For issues and questions:
 
 - **Documentation**: [iQ Key Value Documentation](https://docs.iqkv.site)
 - **Issues**: [GitHub Issues](https://github.com/IQKV/foundation-gateway-service/issues)
-- **Email**: team@iqkv.dev
+- **Email**: contact@iqkv.com

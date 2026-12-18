@@ -191,7 +191,7 @@ config:
     port: 587
     username: ""   # Override via --set config.mail.username=xxx
     password: ""   # Override via --set config.mail.password=xxx
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
     fromName: "iQ Key Value"
     replyTo: ""
     # Email transport provider: "smtp" (default) or "resend"
@@ -201,7 +201,7 @@ config:
       apiKey: ""   # Must be overridden via --set-string config.mail.resend.apiKey in pipeline
 
   # Application base URL (used in email links)
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
 
   # Messaging Configuration
   messaging:
@@ -215,7 +215,7 @@ config:
   stripe:
     secretKey: ""        # Must be overridden via --set-string config.stripe.secretKey in pipeline
     webhookSecret: ""    # Must be overridden via --set-string config.stripe.webhookSecret in pipeline
-    portalReturnUrl: "https://app.iqkv.site/billing"
+    portalReturnUrl: "https://app.demo.iqkv.com/billing"
 
   # Lemon Squeezy Configuration — active when paymentGatewayType=LEMON_SQUEEZY
   # Operators must pre-create products/variants in the LS dashboard and set externalVariantId
@@ -224,7 +224,7 @@ config:
     apiKey: ""           # Must be overridden via --set-string config.lemonSqueezy.apiKey in pipeline
     storeId: ""          # Must be overridden via --set-string config.lemonSqueezy.storeId in pipeline
     webhookSecret: ""    # Must be overridden via --set-string config.lemonSqueezy.webhookSecret in pipeline
-    portalReturnUrl: "https://app.iqkv.site/billing"
+    portalReturnUrl: "https://app.demo.iqkv.com/billing"
 
 # Monitoring Configuration
 monitoring:

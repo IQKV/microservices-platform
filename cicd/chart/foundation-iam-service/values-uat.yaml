@@ -55,12 +55,12 @@ config:
     port: 1025
     username: ""
     password: ""
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
     fromName: "iQ Key Value"
 
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
   oauth2:
-    postLoginRedirectUri: "https://app.iqkv.site/auth/callback"
+    postLoginRedirectUri: "https://app.demo.iqkv.com/auth/callback"
 
 # Enable monitoring in staging
 monitoring:

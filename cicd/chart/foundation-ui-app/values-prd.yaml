@@ -47,7 +47,7 @@ app:
 
         # Security.txt for responsible disclosure
         location /.well-known/security.txt {
-            return 200 "Contact: noreply@iqkv.dev\nExpires: 2025-12-31T23:59:59.000Z\n";
+            return 200 "Contact: noreply@iqkv.com\nExpires: 2025-12-31T23:59:59.000Z\n";
             add_header Content-Type text/plain;
         }
 
@@ -106,7 +106,7 @@ ingress:
     nginx.ingress.kubernetes.io/rate-limit: "100"
     nginx.ingress.kubernetes.io/rate-limit-window: "1m"
   hosts:
-    - host: app.iqkv.site
+    - host: app.demo.iqkv.com
       paths:
         - path: /
           pathType: Prefix

@@ -111,13 +111,13 @@ config:
     port: 587
     username: ""  # Must be overridden via --set-string config.mail.username in pipeline
     password: ""  # Must be overridden via --set-string config.mail.password in pipeline
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
     fromName: "iQ Key Value"
 
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
 
   stripe:
-    portalReturnUrl: "https://app.iqkv.site/billing"
+    portalReturnUrl: "https://app.demo.iqkv.com/billing"
 
   # Lemon Squeezy credentials for production — all secrets injected by pipeline
   # Operators must pre-create products/variants in the LS dashboard and configure
@@ -126,7 +126,7 @@ config:
     apiKey: ""           # Must be overridden via --set-string config.lemonSqueezy.apiKey in pipeline
     storeId: ""          # Must be overridden via --set-string config.lemonSqueezy.storeId in pipeline
     webhookSecret: ""    # Must be overridden via --set-string config.lemonSqueezy.webhookSecret in pipeline
-    portalReturnUrl: "https://app.iqkv.site/billing"
+    portalReturnUrl: "https://app.demo.iqkv.com/billing"
 
 # Enable production monitoring
 monitoring:

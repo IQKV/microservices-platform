@@ -114,16 +114,16 @@ config:
     port: 587
     username: ""  # Must be overridden via --set-string config.mail.username in pipeline
     password: ""  # Must be overridden via --set-string config.mail.password in pipeline
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
     fromName: "iQ Key Value"
     # provider: "resend"       # Uncomment to switch to Resend HTTP API
     # resend:
     #   apiKey: ""             # Must be overridden via --set-string config.mail.resend.apiKey in pipeline
 
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
   oauth2:
     baseUrl: "https://iam-service.iqkv.site"
-    postLoginRedirectUri: "https://app.iqkv.site/auth/callback"
+    postLoginRedirectUri: "https://app.demo.iqkv.com/auth/callback"
     encryptionKey: ""  # Must be overridden via --set-string config.oauth2.encryptionKey in pipeline
 
 # Enable production monitoring

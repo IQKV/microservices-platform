@@ -92,7 +92,7 @@ minio:
   publicBuckets:
     - iqkv-iam-assets
   consoleRedirectUrl: "https://minio-console-sit.iqkv.site"
-  corsAllowedOrigins: "https://app.iqkv.site,https://admin.iqkv.site"
+  corsAllowedOrigins: "https://app.demo.iqkv.com,https://admin.demo.iqkv.com"
 
 mailhog:
   enabled: true

@@ -214,7 +214,7 @@ config:
     port: 587
     username: ""   # Override via --set config.mail.username=xxx
     password: ""   # Override via --set config.mail.password=xxx
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
     fromName: "iQ Key Value"
     replyTo: ""
     # Email transport provider: "smtp" (default) or "resend"
@@ -224,13 +224,13 @@ config:
       apiKey: ""   # Must be overridden via --set-string config.mail.resend.apiKey in pipeline
 
   # Application base URL (used in email links)
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
 
   # OAuth2 / OIDC Configuration
   oauth2:
     enabledProviders: "google,github"
     baseUrl: "http://localhost:8080"
-    postLoginRedirectUri: "https://app.iqkv.site/auth/callback"
+    postLoginRedirectUri: "https://app.demo.iqkv.com/auth/callback"
     autoProvisionUsers: true
     stateTtl: "PT10M"
     stateTtlMax: "PT15M"

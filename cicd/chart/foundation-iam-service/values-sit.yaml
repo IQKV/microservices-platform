@@ -55,11 +55,11 @@ config:
     port: 1025
     username: ""
     password: ""
-    from: "noreply@iqkv.dev"
+    from: "noreply@iqkv.com"
 
-  appBaseUrl: "https://app.iqkv.site"
+  appBaseUrl: "https://app.demo.iqkv.com"
   oauth2:
-    postLoginRedirectUri: "https://app.iqkv.site/auth/callback"
+    postLoginRedirectUri: "https://app.demo.iqkv.com/auth/callback"
 
 # Platform rollout mode — must match foundation-billing-service and foundation-gateway-service
 platform:

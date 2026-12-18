@@ -97,7 +97,7 @@ ingress:
     nginx.ingress.kubernetes.io/websocket-services: foundation-ui-app
     # CORS is handled by the API backend, not the frontend ingress
   hosts:
-    - host: app.iqkv.site
+    - host: app.demo.iqkv.com
       paths:
         - path: /
           pathType: Prefix

@@ -44,8 +44,8 @@ config:
   cmsServiceUri: "http://foundation-cms-service"
   cors:
     allowedOrigins:
-      - "https://admin.iqkv.site"
-      - "https://app.iqkv.site"
+      - "https://admin.demo.iqkv.com"
+      - "https://app.demo.iqkv.com"
       - "https://iqkv.site"
 
 ingress:
