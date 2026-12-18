@@ -3,9 +3,9 @@
 > Spring Boot microservices platform demonstrating modern architecture patterns, security best practices, and operational excellence for building scalable distributed systems.
 
 [![Project Site](https://img.shields.io/badge/Project-iqkv.dev-blue?style=for-the-badge&logo=appveyor)](https://iqkv.dev)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-iqkv.site-success?style=for-the-badge&logo=rocket)](https://iqkv.site)
-[![Tenant App](https://img.shields.io/badge/Tenant%20App-app.iqkv.site-informational?style=for-the-badge)](https://app.iqkv.site)
-[![Platform Admin](https://img.shields.io/badge/Platform%20Admin-admin.iqkv.site-blueviolet?style=for-the-badge)](https://admin.iqkv.site)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-demo.iqkv.com-success?style=for-the-badge&logo=rocket)](https://demo.iqkv.com)
+[![Tenant App](https://img.shields.io/badge/Tenant%20App-app.demo.iqkv.com-informational?style=for-the-badge)](https://app.demo.iqkv.com)
+[![Platform Admin](https://img.shields.io/badge/Platform%20Admin-admin.demo.iqkv.com-blueviolet?style=for-the-badge)](https://admin.demo.iqkv.com)
 [![Swagger UI](https://img.shields.io/badge/API%20Docs-swagger-orange?style=for-the-badge&logo=swagger)](https://api.iqkv.site/swagger-ui.html)
 
 <div align="center">
@@ -35,8 +35,8 @@ The platform runs live at **[iqkv.site](https://iqkv.site)** — a fully deploye
 
 | URL                                                                    | What you see                                                                       |
 | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| [app.iqkv.site](https://app.iqkv.site)                                 | Tenant App — sign up, sign in, team management, invitations, account profile       |
-| [admin.iqkv.site](https://admin.iqkv.site)                             | Platform Admin — global user/org management, subscription monitoring, plan catalog |
+| [app.demo.iqkv.com](https://app.demo.iqkv.com)                         | Tenant App — sign up, sign in, team management, invitations, account profile       |
+| [admin.demo.iqkv.com](https://admin.demo.iqkv.com)                     | Platform Admin — global user/org management, subscription monitoring, plan catalog |
 | [api.iqkv.site/swagger-ui.html](https://api.iqkv.site/swagger-ui.html) | Aggregated Swagger UI — all backend APIs in one place                              |
 
 > Observability tools (Grafana, Prometheus, RabbitMQ management, MailHog) are available in the local Docker demo only — see [Getting Started](#getting-started).

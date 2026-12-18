@@ -3,9 +3,9 @@
 > Enterprise microservices foundation for scalable SaaS products. Essential business infrastructure—Identity, Payments, and API Gateway—on secure, multi-tenant architecture.
 
 [![Project Site](https://img.shields.io/badge/Project-iqkv.dev-blue?style=for-the-badge&logo=appveyor)](https://iqkv.dev)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-iqkv.site-success?style=for-the-badge&logo=rocket)](https://iqkv.site)
-[![Tenant App](https://img.shields.io/badge/Tenant%20App-app.iqkv.site-informational?style=for-the-badge)](https://app.iqkv.site)
-[![Platform Admin](https://img.shields.io/badge/Platform%20Admin-admin.iqkv.site-blueviolet?style=for-the-badge)](https://admin.iqkv.site)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-demo.iqkv.com-success?style=for-the-badge&logo=rocket)](https://demo.iqkv.com)
+[![Tenant App](https://img.shields.io/badge/Tenant%20App-app.demo.iqkv.com-informational?style=for-the-badge)](https://app.demo.iqkv.com)
+[![Platform Admin](https://img.shields.io/badge/Platform%20Admin-admin.demo.iqkv.com-blueviolet?style=for-the-badge)](https://admin.demo.iqkv.com)
 [![Swagger UI](https://img.shields.io/badge/API%20Docs-swagger-orange?style=for-the-badge&logo=swagger)](https://api.iqkv.site/swagger-ui.html)
 
 ## Table of Contents
@@ -25,13 +25,13 @@ The platform runs live at **[iqkv.site](https://iqkv.site)** with all services a
 
 | URL                                                                    | Description                                                     |
 | ---------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [app.iqkv.site](https://app.iqkv.site)                                 | Tenant App — sign up, sign in, team management, invitations     |
-| [admin.iqkv.site](https://admin.iqkv.site)                             | Platform Admin — users, organizations, subscriptions, audit log |
+| [app.demo.iqkv.com](https://app.demo.iqkv.com)                         | Tenant App — sign up, sign in, team management, invitations     |
+| [admin.demo.iqkv.com](https://admin.demo.iqkv.com)                     | Platform Admin — users, organizations, subscriptions, audit log |
 | [api.iqkv.site/swagger-ui.html](https://api.iqkv.site/swagger-ui.html) | Aggregated Swagger UI                                           |
 
 > Observability tools (Grafana, Prometheus, RabbitMQ management, MailHog) are available in the local Docker demo only — see [Quick Start](#quick-start).
 
-**Demo credentials** — the instance runs in `MULTI_TENANT` mode. Sign up freely at [app.iqkv.site](https://app.iqkv.site) to create an isolated tenant workspace. Platform Admin access and billing test credentials are available on request.
+**Demo credentials** — the instance runs in `MULTI_TENANT` mode. Sign up freely at [app.demo.iqkv.com](https://app.demo.iqkv.com) to create an isolated tenant workspace. Platform Admin access and billing test credentials are available on request.
 
 ## Business Pillars
 
