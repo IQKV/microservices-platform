@@ -1,3 +1,9 @@
+> ## What is this template all about?
+>
+> A production-ready starter kit that comes with the routine checks already in place — CI build, commit-message and pull-request title validation, and automated dependency updates. It lets you start from working functionality rather than wiring the basics from scratch.
+
+---
+
 # 🚀 iQ Key Value Microservices Platform
 
 > Spring Boot microservices platform demonstrating modern architecture patterns, security best practices, and operational excellence for building scalable distributed systems.
