@@ -29,7 +29,7 @@
 
 ## Live Demo
 
-The platform runs live at **[iqkv.site](https://demo.iqkv.com)** — a fully deployed instance of this repository with all services, both SPAs, and the complete observability stack.
+The platform runs live at **[demo.iqkv.com](https://demo.iqkv.com)** — a fully deployed instance of this repository with all services, both SPAs, and the complete observability stack.
 
 ### Public entry points
 

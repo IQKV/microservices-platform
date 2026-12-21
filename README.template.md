@@ -21,7 +21,7 @@
 
 ## Live Demo
 
-The platform runs live at **[iqkv.site](https://demo.iqkv.com)** with all services and both SPAs deployed.
+The platform runs live at **[demo.iqkv.com](https://demo.iqkv.com)** with all services and both SPAs deployed.
 
 | URL                                                                    | Description                                                     |
 | ---------------------------------------------------------------------- | --------------------------------------------------------------- |
