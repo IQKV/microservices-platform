@@ -6,7 +6,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-demo.iqkv.com-success?style=for-the-badge&logo=rocket)](https://demo.iqkv.com)
 [![Tenant App](https://img.shields.io/badge/Tenant%20App-app.demo.iqkv.com-informational?style=for-the-badge)](https://app.demo.iqkv.com)
 [![Platform Admin](https://img.shields.io/badge/Platform%20Admin-admin.demo.iqkv.com-blueviolet?style=for-the-badge)](https://admin.demo.iqkv.com)
-[![Swagger UI](https://img.shields.io/badge/API%20Docs-swagger-orange?style=for-the-badge&logo=swagger)](https://api.iqkv.site/swagger-ui.html)
+[![Swagger UI](https://img.shields.io/badge/API%20Docs-swagger-orange?style=for-the-badge&logo=swagger)](https://api.demo.iqkv.com/swagger-ui.html)
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ The platform runs live at **[iqkv.site](https://iqkv.site)** with all services a
 | ---------------------------------------------------------------------- | --------------------------------------------------------------- |
 | [app.demo.iqkv.com](https://app.demo.iqkv.com)                         | Tenant App — sign up, sign in, team management, invitations     |
 | [admin.demo.iqkv.com](https://admin.demo.iqkv.com)                     | Platform Admin — users, organizations, subscriptions, audit log |
-| [api.iqkv.site/swagger-ui.html](https://api.iqkv.site/swagger-ui.html) | Aggregated Swagger UI                                           |
+| [api.demo.iqkv.com/swagger-ui.html](https://api.demo.iqkv.com/swagger-ui.html) | Aggregated Swagger UI                                           |
 
 > Observability tools (Grafana, Prometheus, RabbitMQ management, MailHog) are available in the local Docker demo only — see [Quick Start](#quick-start).
 
@@ -42,7 +42,7 @@ Critical domains to accelerate product development:
 - **Frontend Experience**: Production-ready React 19 SPAs for tenants and platform administrators, plus a SaaS landing kit and documentation website to complete your product's public presence
 
 <div align="center">
-  <img src="https://github.com/dimdnk/dimdnk/blob/dev/screenshots/chrome_IS8q0S3OwG.gif?raw=true" width="800" alt="IQKV Platform — Platform Admin">
+  <img src="docs/assets/platform-demo.gif" width="800" alt="IQKV Platform — Platform Admin">
   <p><strong>Hybrid Tenancy SaaS Boilerplate. Microservice-first architecture, a collection of small, loosely coupled, and independently deployable services from day one.</strong></p>
 </div>
 
