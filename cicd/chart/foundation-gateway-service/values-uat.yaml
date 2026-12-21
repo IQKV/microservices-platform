@@ -51,7 +51,7 @@ ingress:
     nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
     nginx.ingress.kubernetes.io/proxy-send-timeout: "300"
   hosts:
-    - host: api.iqkv.site
+    - host: api.demo.iqkv.com
       paths:
         - path: /
           pathType: Prefix

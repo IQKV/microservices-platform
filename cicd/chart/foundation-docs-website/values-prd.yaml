@@ -44,7 +44,7 @@ app:
       # CSP configured for iqkv.site domains (Production)
       contentSecurityPolicyConf: |
         # CSP for production VitePress docs with iqkv.site domains
-        add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.iqkv.site https://iqkv.site; object-src 'none'; base-uri 'self';" always;
+        add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.demo.iqkv.com https://demo.iqkv.com; object-src 'none'; base-uri 'self';" always;
 
       # Use base image security headers
       securityConf: ""

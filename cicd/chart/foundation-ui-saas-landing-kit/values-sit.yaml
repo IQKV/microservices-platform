@@ -70,7 +70,7 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
-    - host: www.iqkv.site
+    - host: demo.iqkv.com
       paths:
         - path: /
           pathType: Prefix

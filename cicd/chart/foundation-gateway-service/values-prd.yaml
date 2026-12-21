@@ -46,7 +46,7 @@ config:
     allowedOrigins:
       - "https://admin.demo.iqkv.com"
       - "https://app.demo.iqkv.com"
-      - "https://iqkv.site"
+      - "https://demo.iqkv.com"
 
 ingress:
   enabled: true
@@ -62,7 +62,7 @@ ingress:
     nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
     nginx.ingress.kubernetes.io/proxy-send-timeout: "300"
   hosts:
-    - host: api.iqkv.site
+    - host: api.demo.iqkv.com
       paths:
         - path: /
           pathType: Prefix
