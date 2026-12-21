@@ -23,10 +23,10 @@
 
 The platform runs live at **[demo.iqkv.com](https://demo.iqkv.com)** with all services and both SPAs deployed.
 
-| URL                                                                    | Description                                                     |
-| ---------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [app.demo.iqkv.com](https://app.demo.iqkv.com)                         | Tenant App — sign up, sign in, team management, invitations     |
-| [admin.demo.iqkv.com](https://admin.demo.iqkv.com)                     | Platform Admin — users, organizations, subscriptions, audit log |
+| URL                                                                            | Description                                                     |
+| ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| [app.demo.iqkv.com](https://app.demo.iqkv.com)                                 | Tenant App — sign up, sign in, team management, invitations     |
+| [admin.demo.iqkv.com](https://admin.demo.iqkv.com)                             | Platform Admin — users, organizations, subscriptions, audit log |
 | [api.demo.iqkv.com/swagger-ui.html](https://api.demo.iqkv.com/swagger-ui.html) | Aggregated Swagger UI                                           |
 
 > Observability tools (Grafana, Prometheus, RabbitMQ management, MailHog) are available in the local Docker demo only — see [Quick Start](#quick-start).
