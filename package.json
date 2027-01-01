@@ -26,7 +26,7 @@
     "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.1.2000",
     "release-it": "21.3.0",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "stylelint-config-standard-scss": "18.0.0"
   },
   "lint-staged": {
